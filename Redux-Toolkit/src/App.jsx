@@ -11,6 +11,7 @@ function App() {
       <h1>Count is {count}</h1>
       <button onClick={() => dispatch(decrement())}>-</button>
       <button onClick={() => dispatch(increment())}>+</button>
+      this one is nabin karki
     </div>
   );
 }
